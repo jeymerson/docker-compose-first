@@ -5,9 +5,13 @@ Este projeto é uma demonstração simples de como utilizar **Docker Compose** p
 ## 📂 Estrutura do Projeto
 
 compose-apache/
+
 │── docker-compose.yml # Definição do serviço Apache
+
 │── html/ # Pasta com arquivos da aplicação
+
 │ └── index.html # Página inicial de apresentação
+
 └── README.md # Documentação do projeto
 
 less
